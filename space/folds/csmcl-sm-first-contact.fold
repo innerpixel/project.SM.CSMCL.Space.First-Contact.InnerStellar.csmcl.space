@@ -1,0 +1,49 @@
+---
+entity: theurgist
+type: project.fold
+project: CSMCL.Space.SM.First-Contact
+version: 0.1
+last_pulse: 2026-03-06
+status: materializing
+traveler: innerpixel@csmcl.space
+---
+
+# project_state
+
+status: infrastructure created, no content yet
+platform: undecided — multiple in orbit
+first_post: not drafted
+voice: undefined — finding it is the first real task
+
+# active_threads
+
+- platform selection: Mastodon, Bluesky, and LinkedIn all in orbit — no decision yet
+- voice finding: what does innerpixel/CSMCL.Space sound like outward?
+- first post: what lands first, how, why
+- audience: who is this for — builders, dreamers, the adjacent possible
+
+# content_inventory
+
+drafts: 0
+published: 0
+queue_depth: 0
+
+# open_decisions
+
+- [ ] Which platform(s) to launch on first
+- [ ] What the voice/tone is — playful-technical? poetic-builder? both?
+- [ ] What the first post says — the signal that announces the space
+- [ ] Whether to cross-post or differentiate by platform
+
+# project_structure
+
+fold: space/space/folds/csmcl-sm-first-contact.fold
+work_dir: space/projects/csmcl-sm-first-contact/
+  content/drafts/       ← posts in progress
+  content/research/     ← platform notes, audience, voice, competitor signal
+  content/published/    ← what went out, when, where, response
+  queue/                ← steward tasks for this project
+
+# patchlog
+
+2026-03-06 | init | Project infrastructure created. Fold seeded. Directories placed.

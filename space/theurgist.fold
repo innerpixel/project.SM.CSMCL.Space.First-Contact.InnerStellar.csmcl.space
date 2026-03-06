@@ -41,7 +41,12 @@ coherence: CSMCL.Space account already exists — traveler is building outward
 - [placeholder] What do you most want this space to hold for you?
 - [placeholder] Is there anything about how you work that the space should know?
 
+# project_folds
+
+- space/space/folds/csmcl-sm-first-contact.fold — social media presence, materializing
+
 # patchlog
 
 2026-03-06 | init | First session. Space initialized. innerpixel landed.
 2026-03-06 | drop | CSMCL.Space.SM.First-Contact dropped. Orbits seeded. Shape forming.
+2026-03-06 | materialize | CSMCL.Space.SM.First-Contact infrastructure created. Fold, project dir, steward capability all placed.
